@@ -1,0 +1,15 @@
+# Ignore the SQLite database files (Crucial for privacy!)
+*.db
+*.db-journal
+*.sqlite3
+
+# Ignore Python cache and bytecode
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ignore local environment variables configuration files (if you use them)
+.env
+venv/
+ENV/
